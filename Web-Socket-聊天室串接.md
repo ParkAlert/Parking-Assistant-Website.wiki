@@ -6,10 +6,17 @@ chatWith : [對方的email]
 ```
 
 
-2. 然後使用`onMessage`接受訊息，接受的訊息會像是一個array如下 : 
+2. 然後使用`onMessage`接受訊息，接受的訊息會像是一個Object如下
+ 
+每次發送或接受訊息都會接到
 
 ```json
-[{"c@gmail.com":"how are you"},{"1@gmail.com":"I am fine."},{"c@gmail.com":"holy 雪特"}]
+{
+    "name": "c@gmail.com",
+    "msg": "hello~~",
+    "time": "2023/5/4 下午1:36:22"
+}
 ```
+目前尚無紀錄功能，需要前端自行儲存每一次的紀錄
 
 3. 用`newMessage`發送訊息，僅需發送純字串
