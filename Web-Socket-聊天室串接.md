@@ -4,6 +4,7 @@
 Authorization : Bearer [你的token]
 chatWith : [對方的email]
 ```
+只要任一欄位有缺或錯誤皆會自行斷開連接
 
 
 2. 然後使用`onMessage`接受訊息，接受的訊息會像是一個Object如下
@@ -18,5 +19,6 @@ chatWith : [對方的email]
 }
 ```
 目前尚無紀錄功能，需要前端自行儲存每一次的紀錄
+
 
 3. 用`newMessage`發送訊息，僅需發送純字串
